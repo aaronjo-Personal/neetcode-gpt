@@ -5,10 +5,10 @@ class Solution:
         # Update rule:        x = x - learning_rate * f'(x)
         # Round final answer to 5 decimal places
 
-        while iterations != 0: 
-            der = 2 * init
-            init = init - learning_rate * der
-            iterations -= 1
-        
+
+        for _ in range(iterations):
+            deriviative = 2 * init
+            init = init - learning_rate * deriviative
+
         return round(init, 5)
  
